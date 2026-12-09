@@ -1,0 +1,27 @@
+[project]
+name = "classification-mini-product"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "transformers==4.57.6",
+    "torch==2.2.2",
+    "numpy>=1.26.4,<2",
+    "pandas>=3.0.6,<3.1",
+    "scikit-learn>=1.9.1",
+    "joblib",
+    "matplotlib>=3.11.2",
+    "seaborn>=0.13.2"
+]
+
+[dependency-groups]
+dev = [
+    "ipywidgets>=8.1.9,<9",
+    "jupyterlab>=4.6.4",
+]
+
+[tool.uv]
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]

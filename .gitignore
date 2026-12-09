@@ -6,6 +6,13 @@ __pycache__/
 # C extensions
 *.so
 
+# dataset directory
+datasets/
+
+# models
+model.*
+baseline_model.*
+
 # Distribution / packaging
 .Python
 build/
