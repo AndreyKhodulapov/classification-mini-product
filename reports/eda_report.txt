@@ -1,0 +1,14 @@
+
+Характеристики датасета <bound method PurePath.as_uri of PosixPath('/Users/andreykhodulapov/andrey_personal_projects/classification-mini-product/datasets/data.csv')>:
+
+Размерность: (5842, 2)
+Дубликатов: 6
+Пустых значений: 
+Sentence     0
+Sentiment    0
+dtype: int64
+
+Классов: 3
+Классы: ['positive', 'negative', 'neutral']
+Задача: MULTINOMIAL CLASSIFICATION
+Сбалансированность: Умеренный дисбаланс
