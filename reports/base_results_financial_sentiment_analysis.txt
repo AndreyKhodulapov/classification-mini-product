@@ -1,0 +1,2 @@
+Financial_sentiment_analysis: 
+Baseline Macro F1: 0.5626

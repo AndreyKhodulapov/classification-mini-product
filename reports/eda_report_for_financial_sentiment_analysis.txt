@@ -1,5 +1,5 @@
 
-Характеристики датасета <bound method PurePath.as_uri of PosixPath('/Users/andreykhodulapov/andrey_personal_projects/classification-mini-product/datasets/data.csv')>:
+Характеристики датасета financial_sentiment_analysis:
 
 Размерность: (5842, 2)
 Дубликатов: 6
