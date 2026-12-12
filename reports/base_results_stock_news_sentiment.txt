@@ -1,0 +1,2 @@
+Stock_news_sentiment: 
+Baseline Macro F1: 0.5285

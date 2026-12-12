@@ -1,0 +1,14 @@
+
+Характеристики датасета financial_phrasebank:
+
+Размерность: (2264, 2)
+Дубликатов: 5
+Пустых значений: 
+Sentence     0
+Sentiment    0
+dtype: int64
+
+Классов: 3
+Классы: ['neutral', 'positive', 'negative']
+Задача: MULTINOMIAL CLASSIFICATION
+Сбалансированность: Умеренный дисбаланс

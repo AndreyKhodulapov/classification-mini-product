@@ -1,0 +1,2 @@
+Financial_phrasebank: 
+Baseline Macro F1: 0.8319
