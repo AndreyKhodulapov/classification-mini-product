@@ -1,0 +1,81 @@
+Датасет: financial_sentiment_analysis.csv
+Модель: TF-IDF + LogReg balanced + лемматизация (simplemma)
+Ошибок на тесте: 239 из 1065 (22.4%)
+Строки пронумерованы с 0 по порядку записей в датасете.
+
+Ошибки по фактическим классам
+negative: 43 из 118 (36.4%)
+positive: 101 из 371 (27.2%)
+neutral: 95 из 576 (16.5%)
+
+Пары ошибочных меток (фактическая → предсказанная)
+positive → neutral: 76
+neutral → positive: 55
+neutral → negative: 40
+positive → negative: 25
+negative → positive: 25
+negative → neutral: 18
+
+Примеры ошибок по фактическим классам
+
+negative
+Строка 1125 | negative → neutral
+Coca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .
+
+Строка 3099 | negative → positive
+AB InBev attacks SABMiller bid rebuffal
+
+Строка 1921 | negative → positive
+Also construction expenses have gone up in Russia .
+
+Строка 3163 | negative → neutral
+Finnish sports equipment company Amer Sports said it has decided to lay off 370 workers from its Salomon division in France .
+
+Строка 3737 | negative → positive
+$SPY extreme win today - 2 cents above 2009  low on 10-year and $SPY up 2 percent - life is a bowl of cherries - great short setting up $$
+
+
+positive
+Строка 5307 | positive → neutral
+Under the agreement GeoSentric will provide GyPSii-powered hotel information and reservation services to visitors to China , including such popular cities as Beijing and Shanghai .
+
+Строка 5167 | positive → neutral
+The seminar introduced modern , clean technologies and products , financial tools and sponsorship programs for energy and environment projects as well as the potential to develop clean energy in Vietnam .
+
+Строка 2906 | positive → negative
+$CYTX looks like an ascending channel on Finfiz http://stks.co/f26r4
+
+Строка 4283 | positive → neutral
+Hearst will be able to consolidate about 20 % of all Russian market for advertising in press after the purchase .
+
+Строка 4204 | positive → neutral
+Finnish energy company Fortum Oyj said on November 13 , 2007 it was granted an environmental permit to build a biofuel-fired combined heat and power CHP plant in Vartan harbor in eastern Stockholm .
+
+
+neutral
+Строка 5109 | neutral → positive
+In 2007 , Huhtamaki will continue to invest in organic growth .
+
+Строка 1729 | neutral → positive
+$AAPL broke descending channel....will it hold?
+
+Строка 2929 | neutral → negative
+Cencorp 's net sales in the first quarter is estimated to be EUR0.9-1 .2 m , as compared to EUR4 .5 m in the first quarter 2008 .
+
+Строка 423 | neutral → negative
+ADPnews - Feb 5 , 2010 - Finnish real estate investor Sponda Oyj HEL : SDA1V said today that it slipped to a net loss of EUR 81.5 million USD 11.8 m in 2009 from a profit of EUR 29.3 million in 2008 .
+
+Строка 1630 | neutral → positive
+In the second quarter of 2009 , net sales through operator business partners represented 47 % of the Group 's total net sales .
+
+
+Ручной разбор ошибок текущего прогона
+
+1. Числовые сравнения. В строке 1499 операционная прибыль выросла с 3,3 до 5,3 млн евро, и модель предсказала neutral. В строке 1668 операционная прибыль упала с 7,9 до 5,1 млн евро, и модель предсказала positive. Стоит проверить признаки, которые связывают финансовый показатель с направлением изменения и периодом сравнения.
+
+2. Разнонаправленные показатели в одной новости. В строке 5188 продажи упали на 14% в Финляндии и выросли на 27% за рубежом. В строке 5272 операционный денежный поток вырос на 48%, а свободный упал на 63%. Обе записи размечены как neutral, модель выбрала positive. Такие тексты стоит выделить в отдельную группу для оценки, проверить согласованность разметки и сравнить текущую модель с той, которая учитывает связи между частями предложения.
+
+3. Положительный сигнал из контекста события. Соглашение о запуске сервиса в строке 5307 и разрешение на строительство электростанции в строке 4204 размечены как positive, модель предсказала neutral. Для проверки этого случая стоит собрать размеченные примеры соглашений и разрешений и посмотреть, помогает ли контекст компании и события.
+
+Победитель выбирался по Macro F1 на той же тестовой выборке, на которой построена матрица. Для независимой оценки стоит выбирать модель по кросс-валидации на обучающей части и затем один раз оценивать её на отложенной выборке.
+

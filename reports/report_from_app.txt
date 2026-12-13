@@ -1,6 +1,6 @@
 | Метод | Macro F1 | Улучшение |
 |-------|----------|-----------|
-| Baseline TF-IDF + LogReg | 0.61 | - |
+| Baseline TF-IDF + LogReg | 0.6119 | - |
 | TF-IDF + LogReg + лемматизация (simplemma) | 0.6096 | -0.38% |
 | TF-IDF + LogReg + лемматизация (spaCy) | 0.6123 | +0.07% |
 | TF-IDF + LogReg balanced | 0.6782 | +10.84% |
@@ -36,60 +36,60 @@
 | CountVectorizer + RandomForest | 0.6056 | -1.04% |
 | CountVectorizer + RandomForest + лемматизация (simplemma) | 0.6060 | -0.96% |
 | CountVectorizer + RandomForest + лемматизация (spaCy) | 0.5814 | -4.99% |
-| TF-IDF + LogReg + GridSearchCV (C=10) | 0.6575 | +7.46% |
-| TF-IDF + LogReg + лемматизация (simplemma) + GridSearchCV (C=10) | 0.6543 | +6.93% |
-| TF-IDF + LogReg + лемматизация (spaCy) + GridSearchCV (C=10) | 0.6489 | +6.05% |
-| TF-IDF + LogReg balanced + GridSearchCV (C=1) | 0.6782 | +10.84% |
-| TF-IDF + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=1) | 0.7221 | +18.00% |
-| TF-IDF + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=10) | 0.6988 | +14.20% |
-| TF-IDF + LinearSVC + GridSearchCV (C=1) | 0.6488 | +6.02% |
-| TF-IDF + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=1) | 0.6528 | +6.68% |
-| TF-IDF + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=1) | 0.6504 | +6.30% |
-| TF-IDF + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5579 | -8.82% |
-| TF-IDF + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5696 | -6.91% |
-| TF-IDF + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.5600 | -8.48% |
-| TF-IDF (1–3) + LogReg + GridSearchCV (C=10) | 0.6627 | +8.30% |
-| TF-IDF (1–3) + LogReg + лемматизация (simplemma) + GridSearchCV (C=10) | 0.6625 | +8.27% |
-| TF-IDF (1–3) + LogReg + лемматизация (spaCy) + GridSearchCV (C=10) | 0.6744 | +10.21% |
-| TF-IDF (1–3) + LogReg balanced + GridSearchCV (C=1) | 0.6727 | +9.93% |
-| TF-IDF (1–3) + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=1) | 0.7187 | +17.45% |
-| TF-IDF (1–3) + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=1) | 0.7196 | +17.59% |
-| TF-IDF (1–3) + LinearSVC + GridSearchCV (C=1) | 0.6558 | +7.17% |
-| TF-IDF (1–3) + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=1) | 0.6702 | +9.53% |
-| TF-IDF (1–3) + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=1) | 0.6772 | +10.67% |
-| TF-IDF (1–3) + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5661 | -7.49% |
-| TF-IDF (1–3) + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.6026 | -1.52% |
-| TF-IDF (1–3) + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5665 | -7.43% |
-| CountVectorizer + LogReg + GridSearchCV (C=1) | 0.6616 | +8.13% |
-| CountVectorizer + LogReg + лемматизация (simplemma) + GridSearchCV (C=1) | 0.6582 | +7.57% |
-| CountVectorizer + LogReg + лемматизация (spaCy) + GridSearchCV (C=1) | 0.6725 | +9.91% |
-| CountVectorizer + LogReg balanced + GridSearchCV (C=1) | 0.6827 | +11.57% |
-| CountVectorizer + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=1) | 0.7049 | +15.21% |
-| CountVectorizer + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=1) | 0.6995 | +14.31% |
-| CountVectorizer + LinearSVC + GridSearchCV (C=0.1) | 0.6511 | +6.41% |
-| CountVectorizer + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=0.1) | 0.6703 | +9.54% |
-| CountVectorizer + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=0.1) | 0.6682 | +9.20% |
-| CountVectorizer + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.6056 | -1.04% |
-| CountVectorizer + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.6060 | -0.96% |
-| CountVectorizer + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.5965 | -2.52% |
-| Word2Vec + LogReg | 0.4676 | -23.59% |
-| Word2Vec + LogReg + лемматизация (simplemma) | 0.4610 | -24.66% |
-| Word2Vec + LogReg + лемматизация (spaCy) | 0.4856 | -20.64% |
-| Word2Vec + LogReg balanced | 0.4829 | -21.09% |
-| Word2Vec + LogReg balanced + лемматизация (simplemma) | 0.5042 | -17.61% |
-| Word2Vec + LogReg balanced + лемматизация (spaCy) | 0.5159 | -15.69% |
+| Word2Vec + LogReg | 0.4681 | -23.49% |
+| Word2Vec + LogReg + лемматизация (simplemma) | 0.4557 | -25.53% |
+| Word2Vec + LogReg + лемматизация (spaCy) | 0.4782 | -21.85% |
+| Word2Vec + LogReg balanced | 0.4839 | -20.91% |
+| Word2Vec + LogReg balanced + лемматизация (simplemma) | 0.5031 | -17.78% |
+| Word2Vec + LogReg balanced + лемматизация (spaCy) | 0.5172 | -15.48% |
 | Word2Vec + LinearSVC | 0.4405 | -28.01% |
 | Word2Vec + LinearSVC + лемматизация (simplemma) | 0.4455 | -27.20% |
 | Word2Vec + LinearSVC + лемматизация (spaCy) | 0.4623 | -24.45% |
 | Word2Vec + RandomForest | 0.4868 | -20.44% |
 | Word2Vec + RandomForest + лемматизация (simplemma) | 0.5065 | -17.23% |
 | Word2Vec + RandomForest + лемматизация (spaCy) | 0.5090 | -16.81% |
-| Word2Vec + LogReg + GridSearchCV (C=10, max_iter=2000) | 0.4751 | -22.36% |
-| Word2Vec + LogReg + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.5095 | -16.73% |
-| Word2Vec + LogReg + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.5152 | -15.80% |
-| Word2Vec + LogReg balanced + GridSearchCV (C=10, max_iter=2000) | 0.5062 | -17.27% |
-| Word2Vec + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.5370 | -12.23% |
-| Word2Vec + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.5459 | -10.79% |
+| TF-IDF + LogReg + GridSearchCV (C=10, max_iter=2000) | 0.6575 | +7.46% |
+| TF-IDF + LogReg + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.6543 | +6.93% |
+| TF-IDF + LogReg + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.6489 | +6.05% |
+| TF-IDF + LogReg balanced + GridSearchCV (C=1, max_iter=2000) | 0.6782 | +10.84% |
+| TF-IDF + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=1, max_iter=2000) | 0.7221 | +18.00% |
+| TF-IDF + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.6988 | +14.20% |
+| TF-IDF + LinearSVC + GridSearchCV (C=1) | 0.6488 | +6.02% |
+| TF-IDF + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=1) | 0.6528 | +6.68% |
+| TF-IDF + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=1) | 0.6504 | +6.30% |
+| TF-IDF + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5579 | -8.82% |
+| TF-IDF + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5696 | -6.91% |
+| TF-IDF + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.5600 | -8.48% |
+| TF-IDF (1–3) + LogReg + GridSearchCV (C=10, max_iter=2000) | 0.6627 | +8.30% |
+| TF-IDF (1–3) + LogReg + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.6625 | +8.27% |
+| TF-IDF (1–3) + LogReg + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.6744 | +10.21% |
+| TF-IDF (1–3) + LogReg balanced + GridSearchCV (C=1, max_iter=2000) | 0.6727 | +9.93% |
+| TF-IDF (1–3) + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=1, max_iter=2000) | 0.7187 | +17.45% |
+| TF-IDF (1–3) + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=1, max_iter=2000) | 0.7196 | +17.59% |
+| TF-IDF (1–3) + LinearSVC + GridSearchCV (C=1) | 0.6558 | +7.17% |
+| TF-IDF (1–3) + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=1) | 0.6702 | +9.53% |
+| TF-IDF (1–3) + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=1) | 0.6772 | +10.67% |
+| TF-IDF (1–3) + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5661 | -7.49% |
+| TF-IDF (1–3) + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.6026 | -1.52% |
+| TF-IDF (1–3) + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5665 | -7.43% |
+| CountVectorizer + LogReg + GridSearchCV (C=1, max_iter=2000) | 0.6616 | +8.13% |
+| CountVectorizer + LogReg + лемматизация (simplemma) + GridSearchCV (C=1, max_iter=2000) | 0.6582 | +7.57% |
+| CountVectorizer + LogReg + лемматизация (spaCy) + GridSearchCV (C=1, max_iter=2000) | 0.6725 | +9.91% |
+| CountVectorizer + LogReg balanced + GridSearchCV (C=1, max_iter=2000) | 0.6827 | +11.57% |
+| CountVectorizer + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=1, max_iter=2000) | 0.7049 | +15.21% |
+| CountVectorizer + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=1, max_iter=2000) | 0.6995 | +14.31% |
+| CountVectorizer + LinearSVC + GridSearchCV (C=0.1) | 0.6511 | +6.41% |
+| CountVectorizer + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=0.1) | 0.6703 | +9.54% |
+| CountVectorizer + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=0.1) | 0.6682 | +9.20% |
+| CountVectorizer + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.6056 | -1.04% |
+| CountVectorizer + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.6060 | -0.96% |
+| CountVectorizer + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.5965 | -2.52% |
+| Word2Vec + LogReg + GridSearchCV (C=10, max_iter=2000) | 0.4733 | -22.65% |
+| Word2Vec + LogReg + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.5110 | -16.49% |
+| Word2Vec + LogReg + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.5149 | -15.85% |
+| Word2Vec + LogReg balanced + GridSearchCV (C=10, max_iter=2000) | 0.5056 | -17.37% |
+| Word2Vec + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.5375 | -12.16% |
+| Word2Vec + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.5466 | -10.66% |
 | Word2Vec + LinearSVC + GridSearchCV (C=10) | 0.4608 | -24.69% |
 | Word2Vec + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=10) | 0.5048 | -17.51% |
 | Word2Vec + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=10) | 0.5137 | -16.05% |

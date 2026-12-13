@@ -1,4 +1,5 @@
 import logging
+from pathlib import Path
 
 import pandas as pd
 from sklearn.metrics import f1_score, make_scorer
@@ -7,16 +8,16 @@ from sklearn.pipeline import Pipeline
 
 from app import config
 from app.lemmatization import lemmatize, lemmatize_spacy
-from app.train_baseline import RANDOM_STATE, save_components, split_data
+from app.train_baseline import RANDOM_STATE, split_data
 
 logger = logging.getLogger(__name__)
 LEMMATIZERS = {"simplemma": lemmatize, "spaCy": lemmatize_spacy}
 
 
-def train_improved(data: pd.DataFrame) -> None:
-    baseline = config.baseline_f1
-    if baseline is None:
-        raise RuntimeError("Сначала обучите baseline для этого датасета")
+def train_improved(
+    data: pd.DataFrame, report_path: Path, baseline_result: tuple[Pipeline, str, float],
+) -> tuple[Pipeline, str, float]:
+    best_pipeline, best_method, baseline = baseline_result
 
     x_train, x_test, y_train, y_test = split_data(data)
     if y_train.value_counts().min() < config.cv_folds:
@@ -27,9 +28,8 @@ def train_improved(data: pd.DataFrame) -> None:
     cv = StratifiedKFold(n_splits=config.cv_folds, shuffle=True, random_state=RANDOM_STATE)
     baseline_experiment = (config.baseline_vectoriser, config.baseline_model, None)
     best_score = baseline
-    best_method = "Baseline"
 
-    with config.report_path.open("a+", encoding="utf-8") as report:
+    with report_path.open("a", encoding="utf-8") as report:
         for use_grid in (False, True):
             for experiment in config.experiments:
                 if not use_grid and experiment == baseline_experiment:
@@ -69,8 +69,9 @@ def train_improved(data: pd.DataFrame) -> None:
                 report.flush()
                 logger.info("%s: Macro F1 %.4f, изменение к baseline %s", method, score, improvement)
                 if score > best_score:
-                    save_components(pipeline)
+                    best_pipeline = pipeline
                     best_score = score
                     best_method = method
 
     logger.info("Лучший результат: %s, Macro F1 %.4f", best_method, best_score)
+    return best_pipeline, best_method, best_score

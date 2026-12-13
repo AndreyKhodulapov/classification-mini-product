@@ -12,9 +12,12 @@ project_root = Path(__file__).resolve().parents[1]
 datasets_dir = project_root / "datasets"
 model_path = project_root / "storage" / "best_model.joblib"
 vectoriser_path = project_root / "storage" / "best_vectoriser.joblib"
+metadata_path = model_path.with_name("model_metadata.json")
 report_path = project_root / "reports" / "report_from_app.txt"
 
 name = "financial_sentiment_analysis"
+# Увеличивайте версию при изменении логики обучения или препроцессинга.
+training_version = 1
 SENTIMENT_LABELS = {"negative": 0, "positive": 1, "neutral": 2}
 models = {
     "LogReg": LogisticRegression,
@@ -54,4 +57,3 @@ model_grids = {
 lemmatizers = ("simplemma", "spaCy")
 experiments = tuple(product(vectorisers, models, (None, *lemmatizers)))
 cv_folds = 3
-baseline_f1: float | None = None

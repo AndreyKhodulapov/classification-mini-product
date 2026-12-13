@@ -1,14 +1,19 @@
 import joblib
 from sklearn.pipeline import Pipeline
+from sklearn.utils.validation import check_is_fitted
 
 from app import config
 from app.preprocessing import clean_text
 
 
 def load_inference_pipeline() -> Pipeline:
+    vectoriser = joblib.load(config.vectoriser_path)
+    model = joblib.load(config.model_path)
+    check_is_fitted(vectoriser)
+    check_is_fitted(model)
     return Pipeline([
-        ("vectoriser", joblib.load(config.vectoriser_path)),
-        ("model", joblib.load(config.model_path)),
+        ("vectoriser", vectoriser),
+        ("model", model),
     ])
 
 

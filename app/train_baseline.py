@@ -1,7 +1,7 @@
 import logging
 from math import ceil
+from pathlib import Path
 
-import joblib
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report, f1_score
@@ -46,7 +46,7 @@ def evaluate_pipeline(data: pd.DataFrame, vectoriser, model) -> tuple[Pipeline, 
     return pipeline, score
 
 
-def train_baseline(data: pd.DataFrame) -> Pipeline:
+def train_baseline(data: pd.DataFrame, report_path: Path) -> tuple[Pipeline, str, float]:
     model_class = config.models.get(config.baseline_model, LogisticRegression)
     model_name = config.baseline_model if config.baseline_model in config.models else "LogReg"
     if model_name != config.baseline_model:
@@ -59,24 +59,11 @@ def train_baseline(data: pd.DataFrame) -> Pipeline:
         model=model_class(**config.model_options.get(model_name, {})),  # type: ignore
     )
 
-    save_components(pipeline)
-
-    config.report_path.parent.mkdir(parents=True, exist_ok=True)
-    config.report_path.write_text(
+    method = f"Baseline {config.baseline_vectoriser} + {model_name}"
+    report_path.write_text(
         "| Метод | Macro F1 | Улучшение |\n"
         "|-------|----------|-----------|\n"
-        f"| Baseline {config.baseline_vectoriser} + {model_name} | {score:.2f} | - |\n",
+        f"| {method} | {score:.4f} | - |\n",
         encoding="utf-8",
     )
-    config.baseline_f1 = score
-    logger.info("Отчёт записан в %s", config.report_path)
-    return pipeline
-
-
-def save_components(pipeline: Pipeline) -> None:
-    config.model_path.parent.mkdir(parents=True, exist_ok=True)
-    config.vectoriser_path.parent.mkdir(parents=True, exist_ok=True)
-    joblib.dump(pipeline.named_steps["model"], config.model_path)
-    joblib.dump(pipeline.named_steps["vectoriser"], config.vectoriser_path)
-    logger.info("Модель сохранена в %s", config.model_path)
-    logger.info("Векторизатор сохранён в %s", config.vectoriser_path)
+    return pipeline, method, score

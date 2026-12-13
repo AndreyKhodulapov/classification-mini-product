@@ -1,0 +1,722 @@
+Датасет: financial_sentiment_analysis.csv
+Модель: TF-IDF + LogReg balanced + лемматизация (simplemma)
+Ошибок на тесте: 239 из 1065 (22.4%)
+Строки пронумерованы с 0 по порядку записей в датасете.
+
+Строка 5109 | neutral → positive
+In 2007 , Huhtamaki will continue to invest in organic growth .
+
+Строка 1729 | neutral → positive
+$AAPL broke descending channel....will it hold?
+
+Строка 2929 | neutral → negative
+Cencorp 's net sales in the first quarter is estimated to be EUR0.9-1 .2 m , as compared to EUR4 .5 m in the first quarter 2008 .
+
+Строка 5307 | positive → neutral
+Under the agreement GeoSentric will provide GyPSii-powered hotel information and reservation services to visitors to China , including such popular cities as Beijing and Shanghai .
+
+Строка 423 | neutral → negative
+ADPnews - Feb 5 , 2010 - Finnish real estate investor Sponda Oyj HEL : SDA1V said today that it slipped to a net loss of EUR 81.5 million USD 11.8 m in 2009 from a profit of EUR 29.3 million in 2008 .
+
+Строка 5167 | positive → neutral
+The seminar introduced modern , clean technologies and products , financial tools and sponsorship programs for energy and environment projects as well as the potential to develop clean energy in Vietnam .
+
+Строка 1630 | neutral → positive
+In the second quarter of 2009 , net sales through operator business partners represented 47 % of the Group 's total net sales .
+
+Строка 1887 | neutral → negative
+Operating loss amounted to EUR 0.7 mn compared to a profit of EUR 0.8 mn in the second quarter of 2005 .
+
+Строка 1125 | negative → neutral
+Coca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .
+
+Строка 5272 | neutral → positive
+$AMZN Trailing 12 months operating cash flow rose 48% to $4.98 billion & free cash flow decreased 63% to $388 million http://stks.co/c06zG
+
+Строка 2906 | positive → negative
+$CYTX looks like an ascending channel on Finfiz http://stks.co/f26r4
+
+Строка 4283 | positive → neutral
+Hearst will be able to consolidate about 20 % of all Russian market for advertising in press after the purchase .
+
+Строка 4204 | positive → neutral
+Finnish energy company Fortum Oyj said on November 13 , 2007 it was granted an environmental permit to build a biofuel-fired combined heat and power CHP plant in Vartan harbor in eastern Stockholm .
+
+Строка 3099 | negative → positive
+AB InBev attacks SABMiller bid rebuffal
+
+Строка 1496 | neutral → negative
+It will report full-year results on August 22 .
+
+Строка 3774 | positive → negative
+The company reports a loss for the period of EUR 0.4 mn compared to a loss of EUR 1.9 mn in the corresponding period in 2005 .
+
+Строка 5188 | neutral → positive
+Sales were down 14 per cent in Finland and up 27 per cent abroad where sales were lifted by the strong growth in sales in Russia and Lithuania .
+
+Строка 1499 | positive → neutral
+Finnish silicon wafer technology company Okmetic Oyj ( OMX Helsinki : OKM1V ) reported on Thursday ( 7 August ) an operating profit of EUR5 .3 m for the period January-June 2008 , up from EUR3 .3 m in the corresponding period in 2007 .
+
+Строка 1921 | negative → positive
+Also construction expenses have gone up in Russia .
+
+Строка 5417 | neutral → positive
+$PRGN A bottom right here?
+
+Строка 5210 | neutral → positive
+Insurers: Admiral blows hot and cold but Aviva soars pre-Friends Life merger
+
+Строка 2082 | positive → neutral
+`` We have analyzed Kaupthing Bank Sweden and found a business which fits well into Alandsbanken , '' said Alandsbanken 's chief executive Peter Wiklof in a statement .
+
+Строка 991 | neutral → negative
+Operating profit for 2009 lower than outlook published earlier .
+
+Строка 262 | positive → negative
+$GOOG Testing the 200 day after some consolidation http://stks.co/h0cPJ
+
+Строка 4292 | neutral → positive
+Production levels have been agreed with producers a long time ago , so a fall in consumption will lead to losses .
+
+Строка 1092 | neutral → negative
+Profit before taxes was EUR 4.0 mn , down from EUR 4.9 mn .
+
+Строка 676 | neutral → negative
+In the Baltic countries , sales fell by 42.6 % .
+
+Строка 4868 | positive → neutral
+Etteplan targets to employ at least 20 people in Borl+ñnge .
+
+Строка 402 | neutral → positive
+The world of glass is coming to Egypt and we invite Visitors from all around the world to attend Glass World Exhibition 2009 , Register Now at www.glassworldex.com
+
+Строка 695 | neutral → positive
+Rinkuskiai 's beer sales fell by 6.5 per cent to 4.16 million litres , while Kauno Alus ' beer sales jumped by 6.9 per cent to 2.48 million litres .
+
+Строка 1094 | positive → neutral
+By cutting the number of plants , the group will trim fixed costs .
+
+Строка 178 | positive → neutral
+Following the transaction , Lundbeck has worldwide rights for nalmefene , excluding North America , Mexico , Turkey and South-Korea .
+
+Строка 591 | positive → neutral
+Grapevine city officials in September approved $ 35 million in tax rebates and grants for the expansion .
+
+Строка 2237 | neutral → positive
+AB InBev to sell more SAB assets as seeks EU deal approval
+
+Строка 3163 | negative → neutral
+Finnish sports equipment company Amer Sports said it has decided to lay off 370 workers from its Salomon division in France .
+
+Строка 4447 | neutral → positive
+Look out for vintage fabric cushion covers , '70s coffee pots , ceramic serving dishes , cocktail glasses , and stainless steel party dishes .
+
+Строка 2271 | positive → negative
+@Intuitiv $CLNE gasoline prices spike in California. http://stks.co/t1bOi
+
+Строка 3007 | positive → negative
+@StockTwits: @Kbkiwi: $TSLA Tesla Model S sales exceed target, profitability guidance amended upward: http://stks.co/jQ0w""
+
+Строка 3246 | neutral → negative
+In 2007 , almost two thirds of Orion 's net sales came from these drugs .
+
+Строка 3162 | positive → negative
+The OMX Helsinki 25 index was up 0.92 pct at 2,518.67 and the Helsinki CAP portfolio index was 0.91 pct higher at 4,711.19 .
+
+Строка 2798 | neutral → positive
+Profitability ( EBIT % ) was 13.6 % , compared to 14.3 % in Q2 2009 .
+
+Строка 2362 | neutral → negative
+Operating profit totalled EUR 9.6 mn , down from EUR 42.0 mn the year before .
+
+Строка 2650 | positive → negative
+$amzn 4 period RSI is down at 20, just read Connors book on trading strategies
+
+Строка 3289 | positive → negative
+$SSYS just re-tested lows . Should rise steadily from here. It hit $81 just 21 trading days ago, and $130.86 on Sept 18. It'll do it again.
+
+Строка 4824 | neutral → positive
+Technopolis , St. Petersburg 's Telecommunications University and the Russian Support Fund for Legislative Initiatives signed a protocol of intent in May of this year to set up a technopark in St. Petersburg on the base of the St. Petersburg Telecommunications University .
+
+Строка 1355 | positive → neutral
+The company said it observed a current stabilisation in prices and there is potential for higher prices for deliveries in the first quarter of 2011 .
+
+Строка 3516 | positive → neutral
+Of the price , Kesko 's share is 10 mln euro $ 15.5 mln and it will recognize a gain of 4.0 mln euro $ 6.2 mln on the disposal which will be included in the result for the second quarter of 2008 .
+
+Строка 3737 | negative → positive
+$SPY extreme win today - 2 cents above 2009  low on 10-year and $SPY up 2 percent - life is a bowl of cherries - great short setting up $$
+
+Строка 2166 | negative → neutral
+Finnish Vaahto Group that provides paper-making technology and process machinery is starting negotiations concerning the temporary lay-offs of all 140 employees at the company 's plants in Hollola and Tampere , in Finland .
+
+Строка 3878 | positive → neutral
+`` We are proud to welcome another distribution facility to north Mississippi and the region known as the logistics center of the United States , '' said Gray Swoope , executive director of MDA .
+
+Строка 2226 | negative → neutral
+More than a third of the original participants dropped out due to nausea and other side effects .
+
+Строка 2185 | negative → positive
+European shares plunge, roiled by BHP and oil; hopes turn to ECB
+
+Строка 4464 | negative → neutral
+Nordic banks have already had to write off sizable loans in Latvia , with Swedbank , Nordea , DnB NOR and SEB reporting combined losses in excess of $ 1.35 billion in the period 2007 to 2010 against a backdrop of near economic meltdown in Latvia .
+
+Строка 461 | positive → negative
+$NFLX VISION : short term consolidation then movement higher http://stks.co/j05uu
+
+Строка 3276 | positive → neutral
+The company said that it has started to investigate streamlining its operations in order to meet the tightening competition on the mobile phone charger market .
+
+Строка 5413 | neutral → positive
+The expanded company will continue to be called NewPage .
+
+Строка 4266 | negative → positive
+Tesco set to sell Kipa, Giraffe businesses - Sky News
+
+Строка 1793 | neutral → positive
+RT @jan $ARNA Don't think buyout rumor strong enough too be driving this up just yet...when it is this may fly like aapl...// fly how high?
+
+Строка 1277 | neutral → negative
+As a result , the company has decided it will implement fixed-term temporary lay-offs .
+
+Строка 2923 | positive → negative
+Rival companies $GWR and WATCO eyeing $RA w take-over interest.  http://stks.co/o0xY
+
+Строка 4513 | positive → neutral
+Nokia and Elisa will work together to bring a superior mobile gaming experience for Elisa customers .
+
+Строка 1668 | negative → positive
+Operating profit fell from EUR 7.9 mn in the second quarter of 2005 to EUR 5.1 mn in the second quarter of 2006 .
+
+Строка 4875 | positive → neutral
+$NEON oversold
+
+Строка 1607 | positive → negative
+ouch looks like $tsla shorts getting skinned again
+
+Строка 79 | neutral → negative
+Operating profit totaled EUR 18.6 mn or 8.3 % of net sales .
+
+Строка 5802 | negative → positive
+Reuters: Green Mountain revenue misses, shares plunge http://stks.co/13mW > $GMCR prints 43.80, market in a foul mood, bad day to disappoint
+
+Строка 2621 | positive → negative
+$YELP This goes green and so many shorts are toast!
+
+Строка 4423 | positive → neutral
+` Our strategic cooperation with Rentakran brings us new customers and already-working relationships with the authorities of the new territories , ' said Jarmo Laasanen , a senior manager at Cramo .
+
+Строка 1098 | negative → positive
+CompaniesTesco off to a bad start over Xmas â€“ Kantar
+
+Строка 2138 | neutral → negative
+Finnish shipping company Finnlines ' pretax loss totalled EUR 6.5 mn in the third quarter of 2009 , compared to a profit of EUR 0.3 mn in the third quarter of 2008 .
+
+Строка 4909 | positive → neutral
+After the renovation the biggest moulding line in the Orhangazi foundry is the most modern line in Europe .
+
+Строка 4891 | positive → neutral
+HELSINKI ( AFX ) - Metso said it will upgrade one of UPM-Kymmene 's four paper machines at the latter 's mill in Jaemsaenkoski with a new coating color supply system , machine and process controls and quality measurements .
+
+Строка 4129 | positive → neutral
+Slowly adding some $FIO here but gotta be careful. This will be one of biggest winners in 2012
+
+Строка 1678 | negative → neutral
+So far Norwegian Norske Skog has reduced the staff levels by 1,000 people and plans to reduce production by 200,000 tons in 2008 , while Finnish-Swedish Stora Enso is to cut staff by 1,700 people and production by 500,000 tons .
+
+Строка 3143 | positive → negative
+$PCLN Trying to break daily trend line! Big move could happen https://t.co/gY0aDb2jsQ https://t.co/KPBBCgQ2xy
+
+Строка 5086 | neutral → positive
+Atria will also buy the shares of Kauhajoen Teurastamokiinteistot Oy (Kauhajoki slaughterhouse property)from Itikka Co-operative .
+
+Строка 1503 | neutral → negative
+Operating profit was EUR -0.1 mn , down from EUR 1.3 mn .
+
+Строка 4618 | neutral → positive
+Earnings per share ( EPS ) amounted to a loss of EUR0 .38 .
+
+Строка 3297 | positive → neutral
+Markets had been expecting a poor performance , and the company 's stock was up 6 percent at  x20ac 23.89 US$ 33.84 in early afternoon trading in Helsinki .
+
+Строка 361 | positive → negative
+Barclays sells benchmark indices unit to Bloomberg
+
+Строка 5714 | positive → negative
+$TSLA on fire, what is that 6 up days in a row. Someone neeeeds!! in
+
+Строка 2857 | negative → positive
+$SPY bull move ended waiting for next setup
+
+Строка 2745 | neutral → positive
+Finnish Bank of +àland will launch its long-term pension savings account at the beginning of June 2010 .
+
+Строка 914 | neutral → negative
+GET MIDNIGHTTRADER IN REALTIME : This report is delayed .
+
+Строка 5014 | neutral → positive
+Most of the growth in beer consumption took place in the Far East , Latin America and Africa .
+
+Строка 3454 | neutral → positive
+Seppala transferred the sale to a greater extent than last year to February , and this is reflected on the January sales figures .
+
+Строка 933 | neutral → positive
+Airbus will attempt to evacuate up to 873 people within 90 seconds .
+
+Строка 2534 | positive → neutral
+The Vaisala Group is a successful international technology company that develops , manufactures and markets electronic measurement systems and products .
+
+Строка 3809 | negative → positive
+Raute reported a loss per share of EUR0 .86 for the first half of 2009 , against EPS of EUR0 .74 in the corresponding period of 2008 .
+
+Строка 1942 | neutral → negative
+Operating loss landed at EUR39m including one-offs and at EUR27m excluding one-offs .
+
+Строка 3875 | positive → neutral
+As part of the transaction , M-real and Sappi have also signed a long-term agreement on the supply of pulp and BCTMP and other smaller services and supplies .
+
+Строка 667 | positive → neutral
+`` The announced investment of the carmaker Hyundai for example sounds optimistically for us as of course new cars mean new tires . ''
+
+Строка 4598 | negative → positive
+Just stumbled upon this amazing chart - $OFIX - holy guac. SUPER overbought. http://stks.co/e0PX1
+
+Строка 2846 | neutral → negative
+( ADP News ) - Jan 22 , 2009 - Finnish mobile phones maker Nokia Oyj ( OMX : NOK1V ) said today its operating profit decreased to EUR 5 billion ( USD 6.5 bn ) for 2008 from EUR 8 billion for 2007 .
+
+Строка 3718 | positive → negative
+As a result , the Russia 's import restrictions on Finnish dairy companies will be canceled on 6 August 2010 .
+
+Строка 5372 | neutral → positive
+Finnish Componenta has published its new long-term strategy for the period 2011-2015 with the aim of growing together with its customers .
+
+Строка 2834 | positive → neutral
+Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .
+
+Строка 4152 | negative → positive
+UPDATE 1-Nomura, RBS must pay $806 mln in mortgage bond case-US judge
+
+Строка 1095 | negative → neutral
+$SINA even though the "report" is untrue and has been proven unture, the damage is done. No one wants to touch it now
+
+Строка 3634 | positive → neutral
+`` The CHF is a great product .
+
+Строка 320 | positive → neutral
+TietoEnator itself uses Nokia 's Intellisync Mobile Suite 's wireless email , calendar , and device management capabilities , and the company will now extend these services to its customers .
+
+Строка 1687 | neutral → negative
+The operating margin came down to 2.4 % from 5.7 % .
+
+Строка 83 | neutral → negative
+The fair value of the company 's investment properties went down to EUR 2.768 billion at the end of 2009 from EUR 2.916 billion a year earlier .
+
+Строка 5820 | neutral → positive
+$PAY 2nd time test of the 21.20-30 b/o zone.  Still not breaking out.  Moved my stop up to 20.80.
+
+Строка 3008 | neutral → negative
+Tesco sells half of stake in ecommerce site Lazada to Alibaba for Â£90m
+
+Строка 2157 | neutral → positive
+In a letter to Economic Affairs Minister , the listed Estonian shipping company Tallink asks for the approval to be entitled to a 15 % cut in port fees in 2010 .
+
+Строка 1865 | negative → neutral
+Border Guard Service has banned the mooring of the company car-shipping ferry on its test travel at the railroad-car terminal of the Russian port as the border checkpoint is not yet ready .
+
+Строка 148 | positive → neutral
+It is also 7.7 pct above the 12-month volume weighted average price of the stock .
+
+Строка 4469 | negative → positive
+Sales boost for new Morrisons chief David Potts as Tesco turnaround stalls
+
+Строка 2774 | neutral → positive
+Aviva shuts Friends Life head office in rapid integration move
+
+Строка 4968 | positive → neutral
+Proving that good cellphone design is truly a work of art , the website for the Nokia 6131 provides a colorful canvas for the expression of mobile-inspired sentiments .
+
+Строка 5753 | positive → neutral
+The investments and operational changes enable additional optimisation of the working hours and thereby further cost savings of some 7 % -9 % .
+
+Строка 5322 | positive → neutral
+The costs of the new ropax vessels are 30 % lower than those of the present ones .
+
+Строка 5542 | negative → positive
+US dollar wipes out sales gains for SABMiller
+
+Строка 1505 | neutral → positive
+Earnings per share ( EPS ) amounted to a loss of EUR0 .05 .
+
+Строка 623 | neutral → negative
+( ADPnews ) - Dec 30 , 2009 - Finnish investment group Neomarkka Oyj ( HEL : NEMBV ) said today that it will furlough employee in its unit Reka Cables Ltd for less than 90 days , starting in January 2010 .
+
+Строка 134 | positive → negative
+Facebook, near a buy point last week, faces a different technical test today https://t.co/c72LLMpiNM $FB $AAPL $NFLX https://t.co/fPFbYTYPuY
+
+Строка 480 | negative → neutral
+In January-November 2009 , the group 's sales totalled EUR 7,801.7 mn , which was a drop of 12.6 % from the same period of 2008 .
+
+Строка 3291 | neutral → positive
+This implementation is very important to the operator , since it is about to launch its Fixed-to-Mobile convergence service in Brazil see Brazil : 8 May 2006 : .
+
+Строка 5517 | positive → neutral
+Lean System supports change management and component purchasing extremely well .
+
+Строка 4877 | positive → neutral
+Stockmann MasterCard has widened the scope of this cooperation to Estonia and Latvia .
+
+Строка 4061 | positive → negative
+$PRLB hanging tough in down market due to analyst upgrades last week. Up almost 3%.
+
+Строка 3416 | neutral → negative
+Operating profit decreased to nearly EUR 1.7 mn , however .
+
+Строка 4545 | neutral → positive
+`` That 's a very high figure on the European scale , '' Noop said , recalling however that this also includes beer bought by Finnish tourists .
+
+Строка 4562 | negative → neutral
+$GS sells flat..I am out..
+
+Строка 2675 | neutral → negative
+Net sales of Kyro 's main business area , Glaston Technologies , a manufacturer of glass processing machines , decreased to EUR 161.5 mn from EUR 164.1 mn in January-September 2005 .
+
+Строка 1810 | positive → negative
+Compared with the FTSE 100 index , which rose 28.3 points or 0.5 % on the day , this was a relative price change of 2.3 % .
+
+Строка 2145 | neutral → positive
+Welcome !
+
+Строка 2123 | positive → negative
+ARM Royalties Accelerate as Smartphone Market Regains Strength
+
+Строка 2543 | positive → neutral
+`` After this purchase , Cramo will become the second largest rental services provider in the Latvian market .
+
+Строка 3779 | neutral → positive
+However , the brokers ' ratings on the stock differ .
+
+Строка 2837 | neutral → negative
+France T+®l+®com spent more time studying TeliaSonera than other potential takeover targets because it has a shareholder that wants to sell , Pellissier said .
+
+Строка 1134 | positive → neutral
+Finnish and Swedish construction markets are still experiencing an estimated 4 % annual growth in 2008 .
+
+Строка 5061 | neutral → positive
+Keith Skeoch to step up as David Nish quits as chief executive of Standard Life
+
+Строка 2109 | positive → neutral
+The company is in the process of building a new fleet and has placed orders for 10 P-Max tankers of 65,200 dwt .
+
+Строка 218 | neutral → negative
+The administrators have indicated a need for 900 job cuts at the Irish insurer over the next 15 months .
+
+Строка 1452 | positive → neutral
+There are companies , which are ready to invest their own funds in this deal such as Rostelecom RTS : RTKM .
+
+Строка 3371 | neutral → positive
+In April 2010 , Olvi 's range of ciders will expand with a strawberry-rhubarb and an apple-pear cider in green bottles with a new shape .
+
+Строка 5442 | positive → neutral
+Jarmo Honkamaa , head of the oil refining business at Neste Oil , says the situation looks promising from their viewpoint .
+
+Строка 2286 | positive → neutral
+The divestment is in line with the company 's plans to focus on selected growth segments and streamline corporate structure , the company explained .
+
+Строка 770 | positive → neutral
+The growth in the activeness of Talentum 's customers , which started at the end of 2009 , continued during the reporting period , the company stated .
+
+Строка 2022 | positive → neutral
+The money will be spent `` on strengthening the company 's competitiveness in the sphere of sawmill products and increasing the volume of wood delivered for processing in Russia , '' the release says .
+
+Строка 547 | neutral → positive
+Expense ratio was 102.6 % compared to 92.9 % in the corresponding period in 2005 .
+
+Строка 235 | negative → neutral
+The move was triggered by weak demand for forestry equipment and the uncertain market situation .
+
+Строка 801 | neutral → negative
+While I cant understand what theyre saying , its impressive to watch him hit that ball at those speeds .
+
+Строка 1460 | neutral → positive
+All Amer Sports companies develop and manufacture technically advanced products that improve the performance of active sports participants .
+
+Строка 2396 | negative → neutral
+As a result some 20 persons will no longer be needed .
+
+Строка 1532 | positive → negative
+$SLW is down, but weekly $34 calls (-28.95%), .23 x .25 have 321 volume. Worth a chance here, jmho: http://stks.co/1Qfg
+
+Строка 2430 | positive → neutral
+According to the CEO of Nordea Bank Estonia Vahur Kraft , Nordea Finland and Stockmann have been cooperating for more than ten years .
+
+Строка 2580 | negative → positive
+G4S slides on balance sheet worries
+
+Строка 3903 | neutral → positive
+Member of the HK Ruokatalo Group in Finland , Scan , is launching a joint venture slaughterhouse with Team Ugglarp in Sk+Ñne , southern Sweden .
+
+Строка 131 | negative → neutral
+Temporary lay-offs , affecting the entire workforce , will also be implemented .
+
+Строка 2930 | neutral → negative
+In Finland , the Bank of +àland reports its operating profit fell to EUR 6.1 mn in the second quarter of 2008 from EUR 7.5 mn in the second quarter of 2007 .
+
+Строка 4681 | neutral → negative
+Glencore sees Tripoli-based NOC as sole legal seller of Libyan oil
+
+Строка 3786 | neutral → positive
+To see a slide show of all the newest product releases from Fiskars .
+
+Строка 2130 | positive → neutral
+According to a report by Neomarkka , Kuitu Finland 's customers are interested in buying the company 's products when it restarts production .
+
+Строка 246 | positive → neutral
+VDW combined with LXE devices enhances productivity , enabling workers to use a single device to perform voice , scanning and keyboard functions .
+
+Строка 3055 | neutral → negative
+Operating profit totaled EUR 6.7 mn , down from EUR 7.2 mn in the corresponding period in 2005 .
+
+Строка 4181 | positive → negative
+EU drops Shell, BP, Statoil from ethanol benchmark investigation
+
+Строка 1600 | neutral → negative
+Finnish technology company Raute Corporation ( OMX Helsinki : RUTAV ) issued on Tuesday ( 23 September ) a profit warning for the financial year 2008 .
+
+Строка 5259 | positive → neutral
+The divestment of Raisio 's margarine business in May 2009 gave the company a clearer focus on grain-based products .
+
+Строка 1763 | neutral → negative
+Finnish Scanfil , a systems supplier and contract manufacturer to the communications sector and the electronics industry , reports its net sales totalled EUR 94.7 mn in the first half of 2010 , down from EUR 99.5 mn in the first half of 2009 .
+
+Строка 1500 | neutral → positive
+`` Ruukki is now included on DJSI World for the second year running and the European DJSI STOXX for the third year running .
+
+Строка 305 | positive → neutral
+The Federal Secretary for Transport and Communication of Mexico has awarded Poyry and its Mexican partner Sintra a consulting contract in connection with the Buenavista-Cuautitlan suburban railway .
+
+Строка 3360 | positive → neutral
+Notable gainers among liquid option names this morning include $STX (+7.0%), $NEM (+4.6%), $WDC (+4.2%), $X (+4.1%), and $GME (+3.4%),
+
+Строка 4636 | positive → neutral
+Tectia Corporation HEL : TEC1V , a provider of real-time security solutions , today announced that it has appointed LAN2LAN , a provider of IT services in the UK , to distribute its data security and manage file transfer software .
+
+Строка 2944 | neutral → negative
+Operating profit decreased to EUR 16mn from EUR 21.1 mn in 2008 .
+
+Строка 5123 | positive → neutral
+$KCG bot at 2.24
+
+Строка 2505 | neutral → positive
+In a note to clients published , the Dutch broker described the company 's third quarter results as ` soft ' , although it also noted that Elcoteq retained its guidance , dealers said .
+
+Строка 2008 | negative → neutral
+The airline estimated that the cancellation of its flights due to the closure of European airspace , and the process of recommencing traffic , have caused a the company a loss of EUR20m , including the costs of stranded passengers ' accommodation .
+
+Строка 4371 | positive → neutral
+One attractive factor about the tablets for media companies is that they provide a new way of making money .
+
+Строка 992 | neutral → negative
+Less than ten people will face pension agreements .
+
+Строка 706 | neutral → positive
+The aim is to develop open-source application solutions .
+
+Строка 445 | neutral → positive
+`` Management decided at the end of 2005 to increase cathode copper capacity .
+
+Строка 5691 | negative → positive
+AstraZeneca suffers setback after drug fails to treat eye cancer
+
+Строка 3956 | neutral → positive
+The acquisition was financed with $ 2.56 billion of debt arranged by Goldman , Sachs & Co. .
+
+Строка 791 | positive → neutral
+Return on investment was 5.0 % , compared to a negative 4.1 % in 2009 .
+
+Строка 5100 | neutral → positive
+The increase range will vary up to 10 % .
+
+Строка 344 | negative → positive
+However , its market share shrank to 47.59 per cent from 48 per cent a year earlier .
+
+Строка 3315 | positive → neutral
+According to Atria 's President and CEO Matti Tikkakoski , the company 's Swedish operations significantly improved in the first quarter .
+
+Строка 346 | neutral → positive
+Looks like its booking a one way ticket to its 40 week MA near 50. Losing 10 week here $LULU http://chart.ly/7xb9h9b
+
+Строка 1102 | positive → neutral
+President and CEO Mika Vehvil+ñinen says the positive signs are first and foremost emerging outside Finland .
+
+Строка 335 | neutral → negative
+At 1.33 pm , the OMX Helsinki 25 was 0.30 pct lower at 2,463.67 and the OMX Helsinki was down 0.37 pct at 8,537.42 on volume of 256 mln eur .
+
+Строка 0 | positive → neutral
+The GeoSolutions technology will leverage Benefon 's GPS solutions by providing Location Based Search Technology , a Communities Platform , location relevant multimedia content and a new and powerful commercial model .
+
+Строка 826 | negative → positive
+Operating profit margin was 8.3 % , compared to 11.8 % a year earlier .
+
+Строка 1625 | negative → positive
+$HZNP havent seen vol like this since the runup. lets see one more dip to 2.0x
+
+Строка 394 | positive → negative
+$TSLA 5th wave down on the 1 hour chart, hammer candle developing, close to 200 sma, might be a good spot for calls
+
+Строка 1771 | neutral → positive
+$AGN and $PYPL under pressure along with the market, however there were bullish options trades in both this morning https://t.co/9xG5W8nONT
+
+Строка 3886 | positive → negative
+@harmongreg: $BBRY wkly, Inverse Head and Shoulders forming, triggers over 18.50, PO at least 30.80, watching http://stks.co/iPVJ
+
+Строка 223 | negative → neutral
+The number of bodily injury cases quadrupled in 2000-2006 .
+
+Строка 199 | neutral → positive
+We offer our customers solutions based on renewable raw materials .
+
+Строка 1252 | negative → positive
+LSE-Deutsche BÃ¶rse dealmakers wrong to ignore Brexit risk
+
+Строка 1350 | positive → neutral
+However , Simdax will remain available in the markets where it already has been approved as it has marketing authorisations or submitted applications in more than 40 countries , Orion added .
+
+Строка 5491 | positive → neutral
+Russia 's top container shipping group , Fesco , and Finnish logistics company Nurminen Logistics have started a pilot project offering clients direct intermodal transportation service from Finland to Asia Pacific countries , Fesco said in a statement .
+
+Строка 336 | positive → neutral
+We are honored to be recognized by Gartner as a specialist in Business Process Modeling and Analysis , in the company of many of the largest software vendors in the world .
+
+Строка 5313 | positive → neutral
+HELSINKI , Finland , Sept. 18 , 2009 ( GLOBE NEWSWIRE ) -- Ixonos Plc expands the company 's smartphone R&D services and establishes a new next-generation smartphone design unit in connection with Ixonos ' site in Jyvaeskylae .
+
+Строка 2297 | positive → neutral
+YIT Construction and the town of Riihim+ñki have signed a lease contract whereby the town will occupy the Travel Centre office facilities .
+
+Строка 1111 | neutral → negative
+Finnish Kemira 's net sales EUR decreased to EUR 1,259.6 mn in January-June 2009 from EUR 1,425.1 mn in January-June 2008 .
+
+Строка 4380 | neutral → positive
+Finnish property investor Sponda said it has agreed a 100 mln eur , five-year mln credit facility with Swedbank and a 50 mln eur , seven-year facility with OKO Bank .
+
+Строка 5422 | neutral → negative
+Finnish electronics contract manufacturer Scanfil reports net sales of EUR 241.2 mn in 2006 , down from EUR 321.6 mn in 2005 .
+
+Строка 2273 | neutral → positive
+The Stena Poseidon is a so-called Panamax tanker , designed to be able to pass through the narrow passages in the Panama Canal 's locks .
+
+Строка 1946 | positive → neutral
+Mr Lee said he hoped that Neste 's move will ` pave the way for more collaboration projects between our two countries ' .
+
+Строка 3201 | negative → positive
+UPDATE 5-Barclays Chairman McFarlane axes CEO to speed up strategic change
+
+Строка 2640 | positive → neutral
+The developers of that project predict that once it is completed in April 2009 , Skanssi will attract some 4.5 million visitors annually .
+
+Строка 1037 | neutral → positive
+Net loss in the same period in 2009 was euro18 .6 million .
+
+Строка 84 | negative → neutral
+Dealers said the share was largely hit by investor disappointment about a refining margin of just 9.48 usd per barrel for the quarter and the performance of its shipping unit , which saw EBIT drop to 5 mln eur from 20 mln eur a year amid a fall in volumes and tanker rates .
+
+Строка 3962 | positive → neutral
+The Ministry of Water in Tanzania has awarded Poyry a water and sanitation engineering assignment for the rehabilitation and extension of water supply and sanitation infrastructure in Bukoba and Musoma , situated at Lake Victoria in northern Tanzania .
+
+Строка 247 | positive → neutral
+Thus the method will cut working costs , and will fasten the planning and building processes .
+
+Строка 466 | neutral → positive
+Earnings per share ( EPS ) dropped to EUR 0.21 from EUR 0.31 .
+
+Строка 1477 | negative → positive
+Glencore blames rivals for creating metals glut
+
+Строка 3844 | neutral → positive
+In September alone , the market declined by 10.2 percent year-on-year to 19.28 million liters .
+
+Строка 4675 | neutral → negative
+Scanfil expects net sales in 2008 to remain at the 2007 level .
+
+Строка 4301 | negative → positive
+RT @Cash_Cow $TLT still has a rising RSI & MACD, all this bond buying is signaling some bad moves for the market. $SPY $UUP
+
+Строка 170 | positive → neutral
+The amending of the proposal simplifies the proposed plan and increases the incentive for key employees to stay in the Company .
+
+Строка 3304 | positive → neutral
+The company 's net profit amounted to EE 55.5 mn , which was 36 % more than in 2004 .
+
+Строка 1314 | positive → neutral
+According to Nordic financial group Nordea 's analyst Sami Sarkamies , this makes Nokia 's portfolio competitive again .
+
+Строка 1443 | positive → neutral
+As a domestic business , Best-In is already close to Finnish dog owners .
+
+Строка 2611 | neutral → positive
+Technopolis has Finnish operations in Oulu , Vantaa , Espoo , Lappeenranta , Jyvaskyla and Tampere and is also preparing to expand its operations to Russia .
+
+Строка 2781 | negative → neutral
+The majority of the company 's personnel in Finland is temporarily laid off from one to six weeks in the period from February to June 2009 period .
+
+Строка 759 | neutral → positive
+The company plans to spend the proceeds from the rights offering for strengthening its balance sheet .
+
+Строка 5824 | positive → neutral
+`` In the newly formed company YIT Stavo the local contact network , expertise and market know how of Euro Stavokonsult will be combined with YIT 's housing concept , '' said Juha Kostiainen , Yit 's Vice President , Corporate Communications and Business Development .
+
+Строка 4892 | positive → neutral
+Brazilian non-profit interbank Camara Interbancaria de Pagamentos CIP has acquired solutions from US business integration solutions provider Sterling Commerce , the latter company said in a statement .
+
+Строка 3451 | negative → neutral
+UPM said the move will lower net profit by  x20ac 385 million US$ 520 million in the second quarter , mainly due to impairment charges .
+
+Строка 2039 | positive → neutral
+Its board of directors will propose a dividend of EUR0 .12 per share for 2010 , up from the EUR0 .08 per share paid in 2009 .
+
+Строка 5243 | positive → neutral
+According to M-real 's CEO , Mikko Helander , this transaction will enable the company to proceed swiftly with its restructuring program .
+
+Строка 1583 | negative → positive
+The sales of the Tiimari segment fell by 4.0 % year-on-year to EUR3 .3 m in June 2010 .
+
+Строка 4187 | positive → neutral
+Employees are also better prepared to answer calls , since they already have detailed information about the caller before they answer the phone . ''
+
+Строка 5548 | positive → negative
+Covered my small $MWW short @ 7.99 for a .16 loss. Flat on the day. All cash now.
+
+Строка 4986 | neutral → positive
+The insurance division turned a EUR120m profit .
+
+Строка 2324 | positive → neutral
+The competition was received with great enthusiasm by the employees , he goes on .
+
+Строка 806 | neutral → negative
+( ADPnews ) - Feb 3 , 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR 46 million ( USD 64.5 m ) in the fourth quarter of 2009 from a
+
+Строка 1871 | neutral → negative
+Konecranes Oyj KCR1V FH fell 5.5 percent to 20.51 euros , the biggest fall since June .
+
+Строка 3935 | positive → neutral
+The sale will lead to a pretax capital gain of EUR 22 million for the Finnish company in 2011 .
+
+Строка 5570 | neutral → negative
+Last year , 8.3 million passengers flew the airline , down 4 percent from 2007 .
+
+Строка 1949 | positive → neutral
+The newly created position has been established to strengthen Amer Sports ' management in strategic planning and execution .
+
+Строка 4895 | negative → positive
+Finnish business software group AffectoGenimap Oyj said its net profit halved to 1.2 mln euro ( $ 1.5 mln ) in the first nine months of 2006 from 2.2 mln euro ( $ 2.8 mln ) in the same period of 2005 .
+
+Строка 1736 | neutral → negative
+$tsla X recall not a big deal... the problem is now they will have an excuse to guide way way lower...
+
+Строка 3167 | neutral → positive
+$YHOO fishy action. New party interested (DailyMail) bounce & retreats. Not short by any means, but action questions big up move. Thoughts?
+
+Строка 3546 | positive → neutral
+`` The lowering of prices by us and by our competitors shows that the real estate market has stabilised and returned into balance and apartments are acquiring a fair price in the eyes of our clients .
+
