@@ -1,0 +1,74 @@
+import logging
+
+import pandas as pd
+from sklearn.metrics import f1_score, make_scorer
+from sklearn.model_selection import GridSearchCV, StratifiedKFold
+from sklearn.pipeline import Pipeline
+
+from app import config
+from app.lemmatization import lemmatize
+from app.train_baseline import RANDOM_STATE, save_components, split_data
+
+logger = logging.getLogger(__name__)
+
+
+def train_improved(data: pd.DataFrame) -> None:
+    baseline = config.baseline_f1
+    if baseline is None:
+        raise RuntimeError("Сначала обучите baseline для этого датасета")
+
+    x_train, x_test, y_train, y_test = split_data(data)
+    if y_train.value_counts().min() < config.cv_folds:
+        raise ValueError("Недостаточно примеров каждого класса для стратифицированной CV")
+
+    classes = sorted(data["label"].unique())
+    macro_f1 = make_scorer(f1_score, labels=classes, average="macro", zero_division=0)
+    cv = StratifiedKFold(n_splits=config.cv_folds, shuffle=True, random_state=RANDOM_STATE)
+    baseline_experiment = (config.baseline_vectoriser, config.baseline_model, False)
+    best_score = baseline
+    best_method = "Baseline"
+
+    with config.report_path.open("a+", encoding="utf-8") as report:
+        for use_grid in (False, True):
+            for vectoriser_name, model_name, use_lemmas in config.experiments:
+                if not use_grid and (vectoriser_name, model_name, use_lemmas) == baseline_experiment:
+                    continue
+                vectoriser_options = config.vectoriser_options[vectoriser_name].copy()
+                method = f"{vectoriser_name} + {model_name}"
+                if use_lemmas:
+                    vectoriser_options["preprocessor"] = lemmatize
+                    method += " + лемматизация"
+
+                pipeline = Pipeline([
+                    ("vectoriser", config.vectorisers[vectoriser_name](**vectoriser_options)),
+                    ("model", config.models[model_name](**config.model_options[model_name])),
+                ])
+                if use_grid:
+                    method += " + GridSearchCV"
+                    logger.info("Подбор гиперпараметров: %s", method)
+                    search = GridSearchCV(
+                        pipeline, config.model_grids[model_name], scoring=macro_f1, cv=cv,
+                        error_score="raise",
+                    )
+                    search.fit(x_train, y_train)
+                    pipeline = search.best_estimator_
+                    logger.info("CV Macro F1: %.4f, параметры: %s", search.best_score_, search.best_params_)
+                    method += " (" + ", ".join(
+                        f"{key.removeprefix('model__')}={value}"
+                        for key, value in search.best_params_.items()
+                    ) + ")"
+                else:
+                    logger.info("Обучение: %s", method)
+                    pipeline.fit(x_train, y_train)
+
+                score = float(macro_f1(pipeline, x_test, y_test))
+                improvement = f"{(score - baseline) / baseline:+.2%}" if baseline else "—"
+                report.write(f"| {method} | {score:.4f} | {improvement} |\n")
+                report.flush()
+                logger.info("%s: Macro F1 %.4f, изменение к baseline %s", method, score, improvement)
+                if score > best_score:
+                    save_components(pipeline)
+                    best_score = score
+                    best_method = method
+
+    logger.info("Лучший результат: %s, Macro F1 %.4f", best_method, best_score)

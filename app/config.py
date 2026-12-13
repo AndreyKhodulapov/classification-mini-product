@@ -1,7 +1,10 @@
+from itertools import product
 from pathlib import Path
 
-from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
+from sklearn.svm import LinearSVC
 
 project_root = Path(__file__).resolve().parents[1]
 datasets_dir = project_root / "datasets"
@@ -11,10 +14,39 @@ report_path = project_root / "reports" / "report_from_app.txt"
 
 name = "financial_sentiment_analysis"
 SENTIMENT_LABELS = {"negative": 0, "positive": 1, "neutral": 2}
-models = {"LogReg": LogisticRegression}
-vectorisers = {"TF-IDF": TfidfVectorizer}
+models = {
+    "LogReg": LogisticRegression,
+    "LogReg balanced": LogisticRegression,
+    "LinearSVC": LinearSVC,
+    "RandomForest": RandomForestClassifier,
+}
+vectorisers = {
+    "TF-IDF": TfidfVectorizer,
+    "TF-IDF (1–3)": TfidfVectorizer,
+    "CountVectorizer": CountVectorizer,
+}
 baseline_model = "LogReg"
 baseline_vectoriser = "TF-IDF"
-model_options = {"LogReg": {"max_iter": 200}}
-vectoriser_options = {"TF-IDF": {"max_features": 5000, "ngram_range": (1, 2)}}
+model_options = {
+    "LogReg": {"max_iter": 200},
+    "LogReg balanced": {"max_iter": 200, "class_weight": "balanced"},
+    "LinearSVC": {"max_iter": 20000, "random_state": 42},
+    "RandomForest": {"n_estimators": 100, "random_state": 42},
+}
+vectoriser_options = {
+    "TF-IDF": {"max_features": 5000, "ngram_range": (1, 2)},
+    "TF-IDF (1–3)": {"max_features": 5000, "ngram_range": (1, 3)},
+    "CountVectorizer": {"max_features": 5000, "ngram_range": (1, 2)},
+}
+model_grids = {
+    "LogReg": {"model__C": [0.1, 1, 10]},
+    "LogReg balanced": {"model__C": [0.1, 1, 10]},
+    "LinearSVC": {"model__C": [0.1, 1, 10]},
+    "RandomForest": {
+        "model__n_estimators": [100, 200],
+        "model__min_samples_leaf": [1, 2],
+    },
+}
+experiments = tuple(product(vectorisers, models, (False, True)))
+cv_folds = 3
 baseline_f1: float | None = None
