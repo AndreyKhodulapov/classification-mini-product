@@ -9,6 +9,7 @@ __pycache__/
 # models
 model.*
 baseline_model.*
+/storage/*.joblib
 
 # Distribution / packaging
 .Python
