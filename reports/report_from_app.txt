@@ -72,3 +72,27 @@
 | CountVectorizer + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.6056 | -1.04% |
 | CountVectorizer + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.6060 | -0.96% |
 | CountVectorizer + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.5965 | -2.52% |
+| Word2Vec + LogReg | 0.4676 | -23.59% |
+| Word2Vec + LogReg + лемматизация (simplemma) | 0.4610 | -24.66% |
+| Word2Vec + LogReg + лемматизация (spaCy) | 0.4856 | -20.64% |
+| Word2Vec + LogReg balanced | 0.4829 | -21.09% |
+| Word2Vec + LogReg balanced + лемматизация (simplemma) | 0.5042 | -17.61% |
+| Word2Vec + LogReg balanced + лемматизация (spaCy) | 0.5159 | -15.69% |
+| Word2Vec + LinearSVC | 0.4405 | -28.01% |
+| Word2Vec + LinearSVC + лемматизация (simplemma) | 0.4455 | -27.20% |
+| Word2Vec + LinearSVC + лемматизация (spaCy) | 0.4623 | -24.45% |
+| Word2Vec + RandomForest | 0.4868 | -20.44% |
+| Word2Vec + RandomForest + лемматизация (simplemma) | 0.5065 | -17.23% |
+| Word2Vec + RandomForest + лемматизация (spaCy) | 0.5090 | -16.81% |
+| Word2Vec + LogReg + GridSearchCV (C=10, max_iter=2000) | 0.4751 | -22.36% |
+| Word2Vec + LogReg + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.5095 | -16.73% |
+| Word2Vec + LogReg + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.5152 | -15.80% |
+| Word2Vec + LogReg balanced + GridSearchCV (C=10, max_iter=2000) | 0.5062 | -17.27% |
+| Word2Vec + LogReg balanced + лемматизация (simplemma) + GridSearchCV (C=10, max_iter=2000) | 0.5370 | -12.23% |
+| Word2Vec + LogReg balanced + лемматизация (spaCy) + GridSearchCV (C=10, max_iter=2000) | 0.5459 | -10.79% |
+| Word2Vec + LinearSVC + GridSearchCV (C=10) | 0.4608 | -24.69% |
+| Word2Vec + LinearSVC + лемматизация (simplemma) + GridSearchCV (C=10) | 0.5048 | -17.51% |
+| Word2Vec + LinearSVC + лемматизация (spaCy) + GridSearchCV (C=10) | 0.5137 | -16.05% |
+| Word2Vec + RandomForest + GridSearchCV (min_samples_leaf=1, n_estimators=200) | 0.4928 | -19.47% |
+| Word2Vec + RandomForest + лемматизация (simplemma) + GridSearchCV (min_samples_leaf=1, n_estimators=100) | 0.5065 | -17.23% |
+| Word2Vec + RandomForest + лемматизация (spaCy) + GridSearchCV (min_samples_leaf=2, n_estimators=100) | 0.5021 | -17.95% |

@@ -6,6 +6,8 @@ from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.svm import LinearSVC
 
+from app.word2vec import Word2VecVectorizer
+
 project_root = Path(__file__).resolve().parents[1]
 datasets_dir = project_root / "datasets"
 model_path = project_root / "storage" / "best_model.joblib"
@@ -24,6 +26,7 @@ vectorisers = {
     "TF-IDF": TfidfVectorizer,
     "TF-IDF (1–3)": TfidfVectorizer,
     "CountVectorizer": CountVectorizer,
+    "Word2Vec": Word2VecVectorizer,
 }
 baseline_model = "LogReg"
 baseline_vectoriser = "TF-IDF"
@@ -37,10 +40,11 @@ vectoriser_options = {
     "TF-IDF": {"max_features": 5000, "ngram_range": (1, 2)},
     "TF-IDF (1–3)": {"max_features": 5000, "ngram_range": (1, 3)},
     "CountVectorizer": {"max_features": 5000, "ngram_range": (1, 2)},
+    "Word2Vec": {"vector_size": 100, "window": 5, "min_count": 2, "epochs": 15, "seed": 42},
 }
 model_grids = {
-    "LogReg": {"model__C": [0.1, 1, 10]},
-    "LogReg balanced": {"model__C": [0.1, 1, 10]},
+    "LogReg": {"model__C": [0.1, 1, 10], "model__max_iter": [2000]},
+    "LogReg balanced": {"model__C": [0.1, 1, 10], "model__max_iter": [2000]},
     "LinearSVC": {"model__C": [0.1, 1, 10]},
     "RandomForest": {
         "model__n_estimators": [100, 200],

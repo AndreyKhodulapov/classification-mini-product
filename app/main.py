@@ -19,6 +19,7 @@ def main() -> int:
     parser.add_argument("--improved", action="store_true", help="Прогнать эксперименты после baseline")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    logging.getLogger("gensim").setLevel(logging.WARNING)
     try:
         data = load_data()
         prepared_data = preprocessing(data)
