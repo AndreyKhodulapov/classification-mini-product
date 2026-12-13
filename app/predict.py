@@ -17,8 +17,21 @@ def load_inference_pipeline() -> Pipeline:
     ])
 
 
-def predict_sentiment(text: str, pipeline: Pipeline) -> int:
+def classify_sentiment(
+    text: str, pipeline: Pipeline, *, include_probabilities: bool = False,
+) -> tuple[int, dict[int, float]]:
     cleaned_text = clean_text(text)
     if not cleaned_text:
         raise ValueError("Введите текст новости")
-    return int(pipeline.predict([cleaned_text])[0])
+    inputs = [cleaned_text]
+    prediction = int(pipeline.predict(inputs)[0])
+    probabilities = {}
+    if include_probabilities and hasattr(pipeline, "predict_proba"):
+        scores = pipeline.predict_proba(inputs)[0]
+        probabilities = {int(label): float(score) for label, score in zip(pipeline.classes_, scores, strict=True)}
+    return prediction, probabilities
+
+
+def predict_sentiment(text: str, pipeline: Pipeline) -> int:
+    prediction, _ = classify_sentiment(text, pipeline)
+    return prediction

@@ -6,7 +6,7 @@ import pandas as pd
 from sklearn.metrics import ConfusionMatrixDisplay, confusion_matrix
 from sklearn.pipeline import Pipeline
 
-from app.config import SENTIMENT_LABELS
+from app.config import SENTIMENT_NAMES, confusion_matrix_path, error_analysis_path
 from app.train_baseline import split_data
 
 
@@ -22,7 +22,7 @@ def analyze_errors(
 ) -> None:
     _, x_test, _, y_test = split_data(data)
     predictions = pipeline.predict(x_test)
-    label_names = {value: name for name, value in SENTIMENT_LABELS.items()}
+    label_names = SENTIMENT_NAMES
     labels = sorted(label_names)
     matrix = confusion_matrix(y_test, predictions, labels=labels)
 
@@ -32,7 +32,7 @@ def analyze_errors(
         ax=axes, cmap="Blues", colorbar=False, values_format="d",
     )
     axes.set(title=f"Confusion matrix — {dataset}", xlabel="Предсказанный класс", ylabel="Фактический класс")
-    figure.savefig(report_dir / "confusion_matrix.png", dpi=160)
+    figure.savefig(report_dir / confusion_matrix_path.name, dpi=160)
 
     cases = pd.DataFrame({"text": data.loc[y_test.index, "text"], "actual": y_test, "predicted": predictions})
     errors = cases.loc[cases["actual"].ne(cases["predicted"])]
@@ -46,7 +46,7 @@ def analyze_errors(
         report.write(header)
         write_cases(report, errors, label_names)
 
-    with (report_dir / "error_analysis.txt").open("w", encoding="utf-8") as report:
+    with (report_dir / error_analysis_path.name).open("w", encoding="utf-8") as report:
         report.write(header)
         report.write("Ошибки по фактическим классам\n")
         errors_by_class = []

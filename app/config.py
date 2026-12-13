@@ -1,4 +1,5 @@
 from itertools import product
+import os
 from pathlib import Path
 
 from sklearn.ensemble import RandomForestClassifier
@@ -10,15 +11,19 @@ from app.word2vec import Word2VecVectorizer
 
 project_root = Path(__file__).resolve().parents[1]
 datasets_dir = project_root / "datasets"
-model_path = project_root / "storage" / "best_model.joblib"
-vectoriser_path = project_root / "storage" / "best_vectoriser.joblib"
+artifacts_dir = Path(os.environ.get("CLASSIFICATION_ARTIFACTS_DIR") or project_root).resolve()
+model_path = artifacts_dir / "storage" / "best_model.joblib"
+vectoriser_path = model_path.with_name("best_vectoriser.joblib")
 metadata_path = model_path.with_name("model_metadata.json")
-report_path = project_root / "reports" / "report_from_app.txt"
+report_path = artifacts_dir / "reports" / "report_from_app.txt"
+error_analysis_path = report_path.with_name("error_analysis.txt")
+confusion_matrix_path = report_path.with_name("confusion_matrix.png")
 
 name = "financial_sentiment_analysis"
 # Увеличивайте версию при изменении логики обучения или препроцессинга.
 training_version = 1
 SENTIMENT_LABELS = {"negative": 0, "positive": 1, "neutral": 2}
+SENTIMENT_NAMES = {value: name for name, value in SENTIMENT_LABELS.items()}
 models = {
     "LogReg": LogisticRegression,
     "LogReg balanced": LogisticRegression,

@@ -41,7 +41,7 @@ def training_identity(path: Path, contents: bytes) -> dict[str, str | int]:
     }
 
 
-def load_cached_pipeline(identity: dict[str, str | int]) -> Pipeline | None:
+def load_cached_pipeline(identity: dict[str, str | int], *, require_reports: bool = False) -> Pipeline | None:
     try:
         metadata = json.loads(config.metadata_path.read_text(encoding="utf-8"))
     except FileNotFoundError:
@@ -53,6 +53,10 @@ def load_cached_pipeline(identity: dict[str, str | int]) -> Pipeline | None:
 
     if not isinstance(metadata, dict) or any(metadata.get(key) != value for key, value in identity.items()):
         logger.info("Изменились данные или настройки обучения")
+        return None
+
+    if require_reports and not all(path.is_file() for path in (config.error_analysis_path, config.confusion_matrix_path)):
+        logger.info("Файлы анализа ошибок отсутствуют")
         return None
 
     try:
@@ -113,29 +117,38 @@ def main(argv: list[str] | None = None) -> int:
     logging.getLogger("gensim").setLevel(logging.WARNING)
     parser = argparse.ArgumentParser(description="Обучение и инференс тональности финансовых новостей")
     parser.add_argument("--text", action="append", default=[], help="Текст новости. Аргумент можно повторять.")
+    parser.add_argument("--ui", action="store_true", help="Запустить веб-интерфейс Gradio.")
     args = parser.parse_args(argv)
 
+    demo = None
     try:
+        if args.ui:
+            from app.ui import build_ui
+
         config.metadata_path.parent.mkdir(parents=True, exist_ok=True)
         with config.metadata_path.with_name(".training.lock").open("a") as lock:
             flock(lock, LOCK_EX)
             dataset_path = get_dataset_path()
             contents = dataset_path.read_bytes()
             identity = training_identity(dataset_path, contents)
-            pipeline = load_cached_pipeline(identity)
+            pipeline = load_cached_pipeline(identity, require_reports=args.ui)
             if pipeline is None:
                 pipeline = train_pipeline(dataset_path, contents, identity)
+            if args.ui:
+                # Gradio копирует отчёты в свой кеш до снятия блокировки обучения.
+                demo = build_ui(pipeline)
     except Exception:
         logger.exception("Не удалось подготовить модель")
         return 1
 
-    labels = {value: name for name, value in config.SENTIMENT_LABELS.items()}
     try:
         for news in args.text:
-            print(labels[predict_sentiment(news, pipeline)])
+            print(config.SENTIMENT_NAMES[predict_sentiment(news, pipeline)])
     except ValueError as error:
         logger.error("Ошибка инференса: %s", error)
         return 1
+    if demo is not None:
+        demo.launch(share=False)
     return 0
 
 
