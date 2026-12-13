@@ -47,6 +47,7 @@ model_grids = {
         "model__min_samples_leaf": [1, 2],
     },
 }
-experiments = tuple(product(vectorisers, models, (False, True)))
+lemmatizers = ("simplemma", "spaCy")
+experiments = tuple(product(vectorisers, models, (None, *lemmatizers)))
 cv_folds = 3
 baseline_f1: float | None = None

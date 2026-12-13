@@ -6,10 +6,11 @@ from sklearn.model_selection import GridSearchCV, StratifiedKFold
 from sklearn.pipeline import Pipeline
 
 from app import config
-from app.lemmatization import lemmatize
+from app.lemmatization import lemmatize, lemmatize_spacy
 from app.train_baseline import RANDOM_STATE, save_components, split_data
 
 logger = logging.getLogger(__name__)
+LEMMATIZERS = {"simplemma": lemmatize, "spaCy": lemmatize_spacy}
 
 
 def train_improved(data: pd.DataFrame) -> None:
@@ -24,20 +25,21 @@ def train_improved(data: pd.DataFrame) -> None:
     classes = sorted(data["label"].unique())
     macro_f1 = make_scorer(f1_score, labels=classes, average="macro", zero_division=0)
     cv = StratifiedKFold(n_splits=config.cv_folds, shuffle=True, random_state=RANDOM_STATE)
-    baseline_experiment = (config.baseline_vectoriser, config.baseline_model, False)
+    baseline_experiment = (config.baseline_vectoriser, config.baseline_model, None)
     best_score = baseline
     best_method = "Baseline"
 
     with config.report_path.open("a+", encoding="utf-8") as report:
         for use_grid in (False, True):
-            for vectoriser_name, model_name, use_lemmas in config.experiments:
-                if not use_grid and (vectoriser_name, model_name, use_lemmas) == baseline_experiment:
+            for experiment in config.experiments:
+                if not use_grid and experiment == baseline_experiment:
                     continue
+                vectoriser_name, model_name, lemmatizer = experiment
                 vectoriser_options = config.vectoriser_options[vectoriser_name].copy()
                 method = f"{vectoriser_name} + {model_name}"
-                if use_lemmas:
-                    vectoriser_options["preprocessor"] = lemmatize
-                    method += " + лемматизация"
+                if lemmatizer is not None:
+                    vectoriser_options["preprocessor"] = LEMMATIZERS[lemmatizer]
+                    method += f" + лемматизация ({lemmatizer})"
 
                 pipeline = Pipeline([
                     ("vectoriser", config.vectorisers[vectoriser_name](**vectoriser_options)),
